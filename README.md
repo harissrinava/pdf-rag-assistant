@@ -2,7 +2,7 @@
 
 A Retrieval-Augmented Generation (RAG) web application built to query dense technical documents, research papers, and reports in plain English. Unlike basic keyword search (`Ctrl + F`) or single-vector pipelines, this app combines **BM25 lexical search** with **dense OpenAI vector embeddings** via Reciprocal Rank Fusion to deliver grounded, page-cited answers.
 
-**Live Demo:** [Click here to try the app](https://your-streamlit-app-link.streamlit.app) *(keep your existing link here)*
+**Live Demo:** [Click here to try the app](https://your-streamlit-app-link.streamlit.app)
 
 ---
 
@@ -30,6 +30,28 @@ As a Statistics student at Carleton University, I regularly work with dense tech
 ### 💻 Run Locally
 
 1. **Clone this repository:**
-   ```bash
-   git clone [https://github.com/harissrinava/pdf-rag-assistant.git](https://github.com/harissrinava/pdf-rag-assistant.git)
-   cd pdf-rag-assistant
+
+       git clone https://github.com/harissrinava/pdf-rag-assistant.git
+       cd pdf-rag-assistant
+
+2. **Set up a virtual environment:**
+
+       python3 -m venv venv
+       source venv/bin/activate
+
+3. **Install dependencies:**
+
+       pip install -r requirements.txt
+
+4. **Launch the app:**
+
+       streamlit run app.py
+
+*(Enter your OpenAI API key in the sidebar when prompted.)*
+
+---
+
+### 👨‍💻 Author
+**Haris Srinavapaheer**  
+B.Math in Statistics, Carleton University  
+[LinkedIn](https://www.linkedin.com/in/haris-s-9b61131a8) • [GitHub](https://github.com/harissrinava)
